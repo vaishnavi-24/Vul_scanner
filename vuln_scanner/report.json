@@ -1,0 +1,719 @@
+{
+  "target": "192.168.15.130",
+  "scan_time": 22.71,
+  "nmap": {
+    "host": "192.168.15.130",
+    "open_ports": [
+      {
+        "port": "21",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "ftp",
+        "version": "2.3.4",
+        "product": "vsftpd"
+      },
+      {
+        "port": "22",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "ssh",
+        "version": "4.7p1 Debian 8ubuntu1",
+        "product": "OpenSSH"
+      },
+      {
+        "port": "23",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "telnet",
+        "version": "",
+        "product": "Linux telnetd"
+      },
+      {
+        "port": "25",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "smtp",
+        "version": "",
+        "product": "Postfix smtpd"
+      },
+      {
+        "port": "53",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "domain",
+        "version": "9.4.2",
+        "product": "ISC BIND"
+      },
+      {
+        "port": "80",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "http",
+        "version": "2.2.8",
+        "product": "Apache httpd"
+      },
+      {
+        "port": "111",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "rpcbind",
+        "version": "2",
+        "product": ""
+      },
+      {
+        "port": "139",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "netbios-ssn",
+        "version": "3.X - 4.X",
+        "product": "Samba smbd"
+      },
+      {
+        "port": "445",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "netbios-ssn",
+        "version": "3.0.20-Debian",
+        "product": "Samba smbd"
+      },
+      {
+        "port": "512",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "exec",
+        "version": "",
+        "product": "netkit-rsh rexecd"
+      },
+      {
+        "port": "513",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "login",
+        "version": "",
+        "product": "OpenBSD or Solaris rlogind"
+      },
+      {
+        "port": "514",
+        "protocol": "tcp",
+        "state": "open",
+        "service": "tcpwrapped",
+        "version": "",
+        "product": ""
+      }
+    ]
+  },
+  "directories": [
+    {
+      "url": "http://192.168.15.130/phpinfo.php",
+      "status_code": 200,
+      "content_length": 48533,
+      "label": "OK"
+    },
+    {
+      "url": "http://192.168.15.130/test",
+      "status_code": 301,
+      "content_length": 320,
+      "label": "Redirect"
+    },
+    {
+      "url": "http://192.168.15.130/.htaccess",
+      "status_code": 403,
+      "content_length": 296,
+      "label": "Forbidden"
+    },
+    {
+      "url": "http://192.168.15.130/server-status",
+      "status_code": 403,
+      "content_length": 300,
+      "label": "Forbidden"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "severity": "HIGH",
+      "name": "Sensitive File Exposed: phpinfo.php",
+      "detail": "File accessible at http://192.168.15.130/phpinfo.php",
+      "evidence": "http://192.168.15.130/phpinfo.php"
+    },
+    {
+      "severity": "MEDIUM",
+      "name": "Missing HSTS header",
+      "detail": "HSTS forces HTTPS and prevents protocol downgrade attacks.",
+      "evidence": ""
+    },
+    {
+      "severity": "MEDIUM",
+      "name": "Missing Content-Security-Policy",
+      "detail": "CSP prevents XSS and data injection attacks.",
+      "evidence": ""
+    },
+    {
+      "severity": "MEDIUM",
+      "name": "Missing X-Frame-Options",
+      "detail": "Page may be vulnerable to clickjacking.",
+      "evidence": ""
+    },
+    {
+      "severity": "MEDIUM",
+      "name": "No HTTPS",
+      "detail": "Target is not using HTTPS. Traffic may be intercepted.",
+      "evidence": ""
+    },
+    {
+      "severity": "LOW",
+      "name": "Missing X-Content-Type-Options",
+      "detail": "Prevents MIME-type sniffing attacks.",
+      "evidence": ""
+    },
+    {
+      "severity": "LOW",
+      "name": "Missing X-XSS-Protection",
+      "detail": "Browser XSS filter not explicitly enabled.",
+      "evidence": ""
+    },
+    {
+      "severity": "LOW",
+      "name": "Missing Referrer-Policy",
+      "detail": "Referrer leakage may expose sensitive URL parameters.",
+      "evidence": ""
+    },
+    {
+      "severity": "LOW",
+      "name": "Missing Permissions-Policy",
+      "detail": "Browser feature access is not restricted.",
+      "evidence": ""
+    },
+    {
+      "severity": "LOW",
+      "name": "Server Version Disclosure",
+      "detail": "Server header reveals software version.",
+      "evidence": "Apache/2.2.8 (Ubuntu) DAV/2"
+    },
+    {
+      "severity": "LOW",
+      "name": "X-Powered-By Disclosure",
+      "detail": "Technology stack is exposed.",
+      "evidence": "PHP/5.2.4-2ubuntu5.10"
+    }
+  ],
+  "fingerprint": [],
+  "cve_findings": [],
+  "msf": {
+    "suggestions": [
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "auxiliary/admin/networking/cisco_vpn_3000_ftp_bypass",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "auxiliary/admin/officescan/tmlisten_traversal",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "auxiliary/admin/tftp/tftp_transfer_util",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "auxiliary/dos/ftp/vsftpd_232",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "auxiliary/dos/scada/d20_tftp_overflow",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "auxiliary/dos/ftp/vsftpd_232",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ftp",
+        "port": "21",
+        "module": "exploit/unix/ftp/vsftpd_234_backdoor",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "auxiliary/admin/http/cisco_7937g_ssh_privesc",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "auxiliary/dos/cisco/cisco_7937g_dos",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "auxiliary/dos/windows/ssh/sysax_sshd_kexchange",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "auxiliary/fuzzers/ssh/ssh_kexinit_corrupt",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "auxiliary/fuzzers/ssh/ssh_version_15",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "auxiliary/scanner/ssh/ssh_enumusers",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "exploit/windows/local/unquoted_service_path",
+        "type": "exploit",
+        "rank": "great",
+        "safe_to_run": false
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "post/multi/gather/ssh_creds",
+        "type": "post",
+        "rank": "normal",
+        "safe_to_run": false
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "post/windows/manage/forward_pageant",
+        "type": "post",
+        "rank": "normal",
+        "safe_to_run": false
+      },
+      {
+        "service": "ssh",
+        "port": "22",
+        "module": "post/windows/manage/install_ssh",
+        "type": "post",
+        "rank": "normal",
+        "safe_to_run": false
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "auxiliary/admin/http/dlink_dir_300_600_exec_noauth",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "auxiliary/admin/http/netgear_pnpx_getsharefolderlist_auth_bypass",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "auxiliary/admin/http/netgear_r6700_pass_reset",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "auxiliary/admin/http/netgear_r7000_backup_cgi_heap_overflow_rce",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "auxiliary/dos/cisco/ios_telnet_rocem",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "exploit/linux/http/asuswrt_lan_rce",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "exploit/linux/http/dlink_diagnostic_exec_noauth",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "exploit/linux/misc/hp_jetdirect_path_traversal",
+        "type": "exploit",
+        "rank": "normal",
+        "safe_to_run": false
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "exploit/linux/telnet/netgear_telnetenable",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "telnet",
+        "port": "23",
+        "module": "exploit/linux/telnet/telnet_encrypt_keyid",
+        "type": "exploit",
+        "rank": "great",
+        "safe_to_run": false
+      },
+      {
+        "service": "smtp",
+        "port": "25",
+        "module": "auxiliary/admin/http/wp_post_smtp_acct_takeover",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "smtp",
+        "port": "25",
+        "module": "auxiliary/client/smtp/emailer",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "smtp",
+        "port": "25",
+        "module": "auxiliary/dos/smtp/sendmail_prescan",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "smtp",
+        "port": "25",
+        "module": "auxiliary/dos/windows/smtp/ms06_019_exchange",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "smtp",
+        "port": "25",
+        "module": "auxiliary/fuzzers/smtp/smtp_fuzzer",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/admin/dcerpc/cve_2020_1472_zerologon",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/admin/dcerpc/cve_2022_26923_certifried",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/admin/dcerpc/samr_account",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/admin/http/pfadmin_set_protected_alias",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/admin/http/pihole_domains_api_exec",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/dos/dns/bind_tkey",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/dos/dns/bind_tsig_badtime",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/gather/vmware_vcenter_vmdir_ldap",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "auxiliary/scanner/misc/clamav_control",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "domain",
+        "port": "53",
+        "module": "exploit/linux/http/dlink_hnap_login_bof",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/admin/2wire/xslt_password_reset",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/admin/appletv/appletv_display_image",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/admin/appletv/appletv_display_video",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/admin/atg/atg_client",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/scanner/http/apache_normalize_path",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/scanner/http/mod_negotiation_brute",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "auxiliary/scanner/http/mod_negotiation_scanner",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "exploit/multi/http/apache_normalize_path_rce",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "http",
+        "port": "80",
+        "module": "exploit/unix/webapp/jquery_file_upload",
+        "type": "exploit",
+        "rank": "excellent",
+        "safe_to_run": false
+      },
+      {
+        "service": "rpcbind",
+        "port": "111",
+        "module": "auxiliary/dos/rpc/rpcbomb",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "netbios-ssn",
+        "port": "139",
+        "module": "auxiliary/dos/samba/read_nttrans_ea_list",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "exec",
+        "port": "512",
+        "module": "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "exec",
+        "port": "512",
+        "module": "auxiliary/admin/backupexec/dump",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "exec",
+        "port": "512",
+        "module": "auxiliary/admin/backupexec/registry",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "exec",
+        "port": "512",
+        "module": "auxiliary/admin/db2/db2rcmd",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "exec",
+        "port": "512",
+        "module": "auxiliary/admin/dcerpc/esc_update_ldap_object",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "login",
+        "port": "513",
+        "module": "auxiliary/admin/appletv/appletv_display_image",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "login",
+        "port": "513",
+        "module": "auxiliary/admin/appletv/appletv_display_video",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "login",
+        "port": "513",
+        "module": "auxiliary/admin/http/arris_motorola_surfboard_backdoor_xss",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "login",
+        "port": "513",
+        "module": "auxiliary/admin/http/manageengine_dir_listing",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      },
+      {
+        "service": "login",
+        "port": "513",
+        "module": "auxiliary/admin/http/manageengine_file_download",
+        "type": "auxiliary",
+        "rank": "normal",
+        "safe_to_run": true
+      }
+    ],
+    "auto_results": {}
+  },
+  "network_hosts": []
+}

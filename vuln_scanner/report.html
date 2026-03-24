@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scan Report · 192.168.15.130</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+          background:#f0f2f5; color:#212121; font-size:14px; }
+  .header { background:#0d1b2a; color:#fff; padding:28px 40px; }
+  .header h1 { font-size:22px; font-weight:700; letter-spacing:-.3px; }
+  .header p  { opacity:.6; font-size:13px; margin-top:5px; }
+  .container { max-width:1200px; margin:0 auto; padding:28px 20px; }
+
+  /* summary strip */
+  .summary { display:flex; gap:12px; margin-bottom:28px; flex-wrap:wrap; }
+  .card { background:#fff; border-radius:10px; padding:16px 20px; flex:1;
+           min-width:110px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+  .card .val { font-size:32px; font-weight:700; line-height:1; }
+  .card .lbl { font-size:12px; color:#757575; margin-top:5px; }
+
+  /* sections */
+  .section { background:#fff; border-radius:10px; padding:22px 24px;
+              margin-bottom:20px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+  .section h2 { font-size:15px; font-weight:700; margin-bottom:14px;
+                 padding-bottom:10px; border-bottom:2px solid #e8eaf6;
+                 color:#1a237e; display:flex; align-items:center; gap:8px; }
+
+  /* tables */
+  table { width:100%; border-collapse:collapse; }
+  th { background:#f8f9fc; padding:9px 12px; text-align:left;
+        font-size:12px; font-weight:700; color:#616161;
+        text-transform:uppercase; letter-spacing:.5px; }
+  td { padding:9px 12px; border-bottom:1px solid #f0f2f5; vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  tr:hover td { background:#fafbff; }
+  a { color:#1565c0; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  code { background:#f5f5f5; padding:1px 5px; border-radius:3px;
+          font-family:'SF Mono',monospace; font-size:12px; }
+  pre { background:#f5f5f5; border-radius:6px; padding:8px 10px; }
+
+  /* MSF exploit rows */
+  tr.exploit-row td { background:#fff8f8; }
+  tr.exploit-row:hover td { background:#fff0f0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Vulnerability Scan Report</h1>
+  <p>Target: 192.168.15.130 &nbsp;·&nbsp;
+     Scan time: 22.71s &nbsp;·&nbsp;
+     2026-03-24 14:14:49</p>
+</div>
+<div class="container">
+
+  <!-- Summary cards -->
+  <div class="summary">
+    <div class="card">
+      <div class="val" style="color:#c62828">1</div>
+      <div class="lbl">High severity</div>
+    </div>
+    <div class="card">
+      <div class="val" style="color:#e65100">4</div>
+      <div class="lbl">Medium severity</div>
+    </div>
+    <div class="card">
+      <div class="val" style="color:#f9a825">6</div>
+      <div class="lbl">Low severity</div>
+    </div>
+    <div class="card">
+      <div class="val" style="color:#1565c0">0</div>
+      <div class="lbl">Informational</div>
+    </div>
+    <div class="card">
+      <div class="val">12</div>
+      <div class="lbl">Open ports</div>
+    </div>
+    <div class="card">
+      <div class="val">4</div>
+      <div class="lbl">Paths found</div>
+    </div>
+    <div class="card">
+      <div class="val" style="color:#b71c1c">10</div>
+      <div class="lbl">MSF exploits</div>
+    </div>
+    <div class="card">
+      <div class="val" style="color:#1565c0">51</div>
+      <div class="lbl">MSF auxiliaries</div>
+    </div>
+    <div class="card">
+      <div class="val" style="color:#6a1b9a">0</div>
+      <div class="lbl">CVE matches</div>
+    </div>
+  </div>
+
+  
+  <div class="section">
+    <h2>&#9881; Metasploit Module Suggestions</h2>
+    <table><thead><tr><th>Port / Service</th><th>Type</th><th>Module</th><th>Status</th><th>Auto-run</th></tr></thead><tbody><tr>
+                      <td><code style="font-weight:600">:21</code> <span style="color:#888;font-size:12px">ftp</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/networking/cisco_vpn_3000_ftp_bypass</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/officescan/tmlisten_traversal</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/tftp/tftp_transfer_util</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/ftp/vsftpd_232</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/scada/d20_tftp_overflow</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/ftp/vsftpd_232</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/unix/ftp/vsftpd_234_backdoor</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:22</code> <span style="color:#888;font-size:12px">ssh</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/cisco_7937g_ssh_privesc</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/cisco/cisco_7937g_dos</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/windows/ssh/sysax_sshd_kexchange</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/fuzzers/ssh/ssh_kexinit_corrupt</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/fuzzers/ssh/ssh_version_15</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/scanner/ssh/ssh_enumusers</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/windows/local/unquoted_service_path</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#6a1b9a;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">POST</span></td>
+                      <td style="font-family:monospace;font-size:12px">post/multi/gather/ssh_creds</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#6a1b9a;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">POST</span></td>
+                      <td style="font-family:monospace;font-size:12px">post/windows/manage/forward_pageant</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#6a1b9a;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">POST</span></td>
+                      <td style="font-family:monospace;font-size:12px">post/windows/manage/install_ssh</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:23</code> <span style="color:#888;font-size:12px">telnet</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/dlink_dir_300_600_exec_noauth</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/netgear_pnpx_getsharefolderlist_auth_bypass</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/netgear_r6700_pass_reset</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/netgear_r7000_backup_cgi_heap_overflow_rce</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/cisco/ios_telnet_rocem</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/linux/http/asuswrt_lan_rce</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/linux/http/dlink_diagnostic_exec_noauth</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/linux/misc/hp_jetdirect_path_traversal</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/linux/telnet/netgear_telnetenable</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/linux/telnet/telnet_encrypt_keyid</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:25</code> <span style="color:#888;font-size:12px">smtp</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/wp_post_smtp_acct_takeover</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/client/smtp/emailer</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/smtp/sendmail_prescan</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/windows/smtp/ms06_019_exchange</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/fuzzers/smtp/smtp_fuzzer</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:53</code> <span style="color:#888;font-size:12px">domain</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/dcerpc/cve_2020_1472_zerologon</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/dcerpc/cve_2022_26923_certifried</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/dcerpc/samr_account</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/pfadmin_set_protected_alias</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/pihole_domains_api_exec</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/dns/bind_tkey</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/dns/bind_tsig_badtime</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/gather/vmware_vcenter_vmdir_ldap</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/scanner/misc/clamav_control</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/linux/http/dlink_hnap_login_bof</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:80</code> <span style="color:#888;font-size:12px">http</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/2wire/xslt_password_reset</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/android/google_play_store_uxss_xframe_rce</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/appletv/appletv_display_image</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/appletv/appletv_display_video</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/atg/atg_client</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/scanner/http/apache_normalize_path</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/scanner/http/mod_negotiation_brute</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/scanner/http/mod_negotiation_scanner</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/multi/http/apache_normalize_path_rce</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">EXPLOIT</span></td>
+                      <td style="font-family:monospace;font-size:12px">exploit/unix/webapp/jquery_file_upload</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:111</code> <span style="color:#888;font-size:12px">rpcbind</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/rpc/rpcbomb</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:139</code> <span style="color:#888;font-size:12px">netbios-ssn</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/dos/samba/read_nttrans_ea_list</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:512</code> <span style="color:#888;font-size:12px">exec</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/android/google_play_store_uxss_xframe_rce</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/backupexec/dump</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/backupexec/registry</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/db2/db2rcmd</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/dcerpc/esc_update_ldap_object</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td><code style="font-weight:600">:513</code> <span style="color:#888;font-size:12px">login</span></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/appletv/appletv_display_image</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/appletv/appletv_display_video</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/arris_motorola_surfboard_backdoor_xss</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/manageengine_dir_listing</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr><tr>
+                      <td></td>
+                      <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">AUXILIARY</span></td>
+                      <td style="font-family:monospace;font-size:12px">auxiliary/admin/http/manageengine_file_download</td>
+                      <td><span style="color:#9e9e9e;font-size:12px">● not found</span></td>
+                      <td style="color:#888;font-size:12px">manual only</td>
+                    </tr></tbody></table>
+  </div>
+
+  
+  <div class="section">
+    <h2>&#9888; CVE Findings (NVD)</h2>
+    <p style='color:#9e9e9e;padding:8px 0'>No CVE data — run with --cve flag.</p>
+  </div>
+
+  
+  <div class="section">
+    <h2>&#128270; Web Vulnerabilities</h2>
+    <table><thead><tr><th>Severity</th><th>Name</th><th>Detail</th><th>Evidence</th></tr></thead><tbody><tr>
+                  <td><span style="background:#c62828;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">HIGH</span></td>
+                  <td>Sensitive File Exposed: phpinfo.php</td>
+                  <td>File accessible at http://192.168.15.130/phpinfo.php</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555">http://192.168.15.130/phpinfo.php</td>
+                </tr><tr>
+                  <td><span style="background:#e65100;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">MEDIUM</span></td>
+                  <td>Missing HSTS header</td>
+                  <td>HSTS forces HTTPS and prevents protocol downgrade attacks.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#e65100;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">MEDIUM</span></td>
+                  <td>Missing Content-Security-Policy</td>
+                  <td>CSP prevents XSS and data injection attacks.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#e65100;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">MEDIUM</span></td>
+                  <td>Missing X-Frame-Options</td>
+                  <td>Page may be vulnerable to clickjacking.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#e65100;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">MEDIUM</span></td>
+                  <td>No HTTPS</td>
+                  <td>Target is not using HTTPS. Traffic may be intercepted.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#f9a825;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">LOW</span></td>
+                  <td>Missing X-Content-Type-Options</td>
+                  <td>Prevents MIME-type sniffing attacks.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#f9a825;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">LOW</span></td>
+                  <td>Missing X-XSS-Protection</td>
+                  <td>Browser XSS filter not explicitly enabled.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#f9a825;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">LOW</span></td>
+                  <td>Missing Referrer-Policy</td>
+                  <td>Referrer leakage may expose sensitive URL parameters.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#f9a825;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">LOW</span></td>
+                  <td>Missing Permissions-Policy</td>
+                  <td>Browser feature access is not restricted.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555"></td>
+                </tr><tr>
+                  <td><span style="background:#f9a825;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">LOW</span></td>
+                  <td>Server Version Disclosure</td>
+                  <td>Server header reveals software version.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555">Apache/2.2.8 (Ubuntu) DAV/2</td>
+                </tr><tr>
+                  <td><span style="background:#f9a825;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">LOW</span></td>
+                  <td>X-Powered-By Disclosure</td>
+                  <td>Technology stack is exposed.</td>
+                  <td style="font-family:monospace;font-size:12px;color:#555">PHP/5.2.4-2ubuntu5.10</td>
+                </tr></tbody></table>
+  </div>
+
+  
+  <div class="section">
+    <h2>&#128268; Service Fingerprinting</h2>
+    <p style='color:#9e9e9e;padding:8px 0'>No fingerprint data — run with --fingerprint flag.</p>
+  </div>
+
+  
+  <div class="section">
+    <h2>&#128225; Open Ports (Nmap)</h2>
+    <table><thead><tr><th>Port</th><th>State</th><th>Service</th><th>Version</th></tr></thead><tbody><tr>
+                  <td><code>21/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>ftp</td>
+                  <td style="color:#555">vsftpd 2.3.4</td>
+                </tr><tr>
+                  <td><code>22/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>ssh</td>
+                  <td style="color:#555">OpenSSH 4.7p1 Debian 8ubuntu1</td>
+                </tr><tr>
+                  <td><code>23/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>telnet</td>
+                  <td style="color:#555">Linux telnetd </td>
+                </tr><tr>
+                  <td><code>25/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>smtp</td>
+                  <td style="color:#555">Postfix smtpd </td>
+                </tr><tr>
+                  <td><code>53/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>domain</td>
+                  <td style="color:#555">ISC BIND 9.4.2</td>
+                </tr><tr>
+                  <td><code>80/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>http</td>
+                  <td style="color:#555">Apache httpd 2.2.8</td>
+                </tr><tr>
+                  <td><code>111/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>rpcbind</td>
+                  <td style="color:#555"> 2</td>
+                </tr><tr>
+                  <td><code>139/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>netbios-ssn</td>
+                  <td style="color:#555">Samba smbd 3.X - 4.X</td>
+                </tr><tr>
+                  <td><code>445/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>netbios-ssn</td>
+                  <td style="color:#555">Samba smbd 3.0.20-Debian</td>
+                </tr><tr>
+                  <td><code>512/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>exec</td>
+                  <td style="color:#555">netkit-rsh rexecd </td>
+                </tr><tr>
+                  <td><code>513/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>login</td>
+                  <td style="color:#555">OpenBSD or Solaris rlogind </td>
+                </tr><tr>
+                  <td><code>514/tcp</code></td>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">OPEN</span></td>
+                  <td>tcpwrapped</td>
+                  <td style="color:#555"> </td>
+                </tr></tbody></table>
+  </div>
+
+  
+  <div class="section">
+    <h2>&#128193; Directory Brute Force</h2>
+    <table><thead><tr><th>Status</th><th>URL</th><th>Size</th><th>Label</th></tr></thead><tbody><tr>
+                  <td><span style="background:#2e7d32;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">200</span></td>
+                  <td><a href="http://192.168.15.130/phpinfo.php" target="_blank">http://192.168.15.130/phpinfo.php</a></td>
+                  <td style="color:#555">48533 bytes</td>
+                  <td style="color:#555">OK</td>
+                </tr><tr>
+                  <td><span style="background:#1565c0;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">301</span></td>
+                  <td><a href="http://192.168.15.130/test" target="_blank">http://192.168.15.130/test</a></td>
+                  <td style="color:#555">320 bytes</td>
+                  <td style="color:#555">Redirect</td>
+                </tr><tr>
+                  <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">403</span></td>
+                  <td><a href="http://192.168.15.130/.htaccess" target="_blank">http://192.168.15.130/.htaccess</a></td>
+                  <td style="color:#555">296 bytes</td>
+                  <td style="color:#555">Forbidden</td>
+                </tr><tr>
+                  <td><span style="background:#b71c1c;color:#fff;padding:2px 9px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.4px">403</span></td>
+                  <td><a href="http://192.168.15.130/server-status" target="_blank">http://192.168.15.130/server-status</a></td>
+                  <td style="color:#555">300 bytes</td>
+                  <td style="color:#555">Forbidden</td>
+                </tr></tbody></table>
+  </div>
+
+  
+
+</div>
+</body>
+</html>
